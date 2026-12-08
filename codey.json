@@ -15,15 +15,6 @@
   ],
   "history": [
     {
-      "timestamp": "2026-11-07T12:05:42.269610+00:00",
-      "daily_commits": 0,
-      "daily_prs": 0,
-      "health": 33.333333333333336,
-      "mood": "grinding",
-      "streak": 0,
-      "tier": "noob"
-    },
-    {
       "timestamp": "2026-11-08T12:26:57.182046+00:00",
       "daily_commits": 0,
       "daily_prs": 0,
@@ -283,11 +274,20 @@
       "mood": "grinding",
       "streak": 0,
       "tier": "noob"
+    },
+    {
+      "timestamp": "2026-12-08T17:27:09.673860+00:00",
+      "daily_commits": 0,
+      "daily_prs": 0,
+      "health": 33.333333333333336,
+      "mood": "grinding",
+      "streak": 0,
+      "tier": "noob"
     }
   ],
   "brutal_stats": {
     "tier": "noob",
-    "github_years": 1.7631759069130732,
+    "github_years": 1.7659137577002053,
     "social_score": 0.625,
     "social_penalties": [
       "quality_curator",
@@ -313,5 +313,5 @@
       "Need Level 10"
     ]
   },
-  "last_update": "2026-12-07T17:53:41.565368+00:00"
+  "last_update": "2026-12-08T17:27:09.673860+00:00"
 }
